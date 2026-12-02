@@ -1,5 +1,6 @@
 import { Outlet } from 'react-router-dom';
 import { useAuth } from '@/stores/useAuthStore';
+import { AppFooter } from './AppFooter';
 import { AppHeader } from './AppHeader';
 import { Sidebar } from './Sidebar';
 import { SignedOut } from './SignedOut';
@@ -25,6 +26,7 @@ export function AccountLayout() {
       ) : (
         <SignedOut />
       )}
+      <AppFooter />
     </div>
   );
 }
